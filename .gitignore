@@ -1,0 +1,69 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Streamlit
+.streamlit/
+
+# Model weights - UNCOMMENT to ignore weights (if too large for git)
+# weights/*.pt
+# weights/*.pth
+# weights/*.ckpt
+# !weights/.gitkeep
+
+# Sample images (keep structure but ignore actual images)
+sample_images/*
+!sample_images/.gitkeep
+
+# Dataset files - UNCOMMENT to ignore dataset (if too large for git)
+# datasets/*.tar
+# datasets/*.tar.gz
+# datasets/*.zip
+# data/
+# !datasets/.gitkeep
+
+# Extracted dataset (can be regenerated, so safe to ignore)
+data/
+!data/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
